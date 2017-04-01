@@ -1,0 +1,3 @@
+Welcome to the prueba wiki!
+
+veamos otra pagina [[link]] 
